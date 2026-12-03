@@ -1,15 +1,15 @@
-// Every heading, paragraph, list item and image of louisvillenorthcampground.com, verbatim (typos included —
-// see AUDIT.md for the list awaiting the owner's OK). Heading levels match the original pages; `npm run
+// Every heading, paragraph, list item and image of louisvillenorthcampground.com, verbatim except the typo and
+// template-leftover fixes the owner approved on 2026-12-03 (listed in AUDIT.md §3 and §5). Heading levels match the original pages; `npm run
 // verify:content` checks that against the crawl. Images are referenced by their original wp-content path.
 // [text](href) marks a link inside copy.
 
 // ---------------------------------------------------------------- Home
 export const home = {
   hero: {
-    // The live H1 reads "Welcome to" + line break + bold "Welcome to Louisville North Campground RV, Tent, and Cabin
-    // Camping" — the repeated "Welcome to" is kept verbatim (AUDIT.md §5).
+    // The live H1 read "Welcome to Welcome to Louisville North…"; the repeated "Welcome to" was dropped (approved
+    // 2026-12-03, AUDIT.md §5). Rendered as the small "Welcome to" line + the large rest.
     h1Lead: 'Welcome to',
-    h1: 'Welcome to Louisville North Campground RV, Tent, and Cabin Camping',
+    h1: 'Louisville North Campground RV, Tent, and Cabin Camping',
     tagline: 'The Closest Campground To Downtown Louisville!',
     image: { k: 'uploads/2024/04/DSC_1118-scaled-2.jpg', alt: 'Camping cabins at Louisville North Campground' },
   },
@@ -23,7 +23,7 @@ export const home = {
   // The three photos on the live page are broken (HTTP 404, left over from another site); campground photos
   // from the same media library stand in. See AUDIT.md.
   stays: [
-    { h2: 'Rv sites', strong: 'Pull Thru or Back In – 20, 30 and 50 Amp Full Hookups', text: 'Nice paved sites for all sized rigs. Close to all campground amenities. Only minutes from Louisville.',
+    { h2: 'RV Sites', strong: 'Pull Thru or Back In – 20, 30 and 50 Amp Full Hookups', text: 'Nice paved sites for all sized rigs. Close to all campground amenities. Only minutes from Louisville.',
       image: { k: 'uploads/2024/04/Gallery-3.jpeg', alt: 'Paved RV sites with full hookups' } },
     { h2: 'Cabins', strong: '1 Room Camping Cabin', text: 'Our cabins sleep 4 people in a double bed and bunk bed. Enjoy your front porch swing, cook a meal on the grill or eat on the nice table out front. Very clean restrooms and showers close by.',
       image: { k: 'uploads/2024/04/DSC_1118-scaled-1.jpg', alt: 'Wooden camping cabins with front porches' } },
@@ -59,9 +59,9 @@ export const activities = {
   hero: { k: 'uploads/2024/04/bike-ride1.jpg', alt: 'Cyclist riding at sunset' },
   sections: [
     { h2: 'Shopping', image: { k: 'uploads/2024/04/Louiseville-north-campground-shopping.jpg', alt: 'One people alone. A senior woman enjoys evening shopping while taking advantage of offers and discounts. On his arm a lot of shopping bags while she looks at her cell phone' },
-      items: ['Greentree Mall is 4 miles away [greentreemall.com](https://www.greentreemall.com/)', 'Bass Pro 4 miles away [basspro.com](https://www.basspro.com/)', 'Walmart is 4 miles away [walmart.com](https://www.walmart.com/)', 'Lowes/Home Depot are 4 miles away.', 'Target, Best Buy, Sams, Old Navy, Pet Smart, Krogers, Meijer’s and TJ Maxx are all 4 miles away.'] },
-    { h2: 'Dinning', image: { k: 'uploads/2024/04/dining.jpeg', alt: 'dining' },
-      items: ['King fish', 'Hooters', 'Harry’s Taphouse'] },
+      items: ['Greentree Mall is 4 miles away [greentreemall.com](https://www.greentreemall.com/)', 'Bass Pro 4 miles away [basspro.com](https://www.basspro.com/)', 'Walmart is 4 miles away [walmart.com](https://www.walmart.com/)', 'Lowes/Home Depot are 4 miles away.', 'Target, Best Buy, Sam’s Club, Old Navy, Pet Smart, Kroger, Meijer and TJ Maxx are all 4 miles away.'] },
+    { h2: 'Dining', image: { k: 'uploads/2024/04/dining.jpeg', alt: 'dining' },
+      items: ['Kingfish', 'Hooters', 'Harry’s Taphouse'] },
     { h2: 'Walking / Biking', image: { k: 'uploads/2024/04/bike-ride1.jpg', alt: 'Cyclist on a trail' },
       items: ['Enjoy walking and biking on the Lewis and Clark Heritage Trail.', 'Ride your bike across the Ohio River to downtown Louisville.'] },
     { h2: 'Sports', image: { k: 'uploads/2024/04/Sports.jpg', alt: 'Sports equipment on grass' },
@@ -77,7 +77,7 @@ export const amenities = {
   groups: [
     { image: { k: 'uploads/2024/04/DSC_1131-scaled-1.jpg', alt: 'RV sites under shade trees' }, items: ['Max Amp 50', 'Max Length 69′', 'WiFi'] },
     { image: { k: 'uploads/2024/04/DSC_1118-scaled-1.jpg', alt: 'Camping cabins' }, items: ['Free Wireless Internet', 'Snack Bar and Convenience Store'] },
-    { image: { k: 'uploads/2024/04/DSC_1147-scaled-1.jpg', alt: 'Fuel station and convenience store' }, items: ['Propane, Gas and Diesel for Sell on Site', 'High Speed Internet Broadband', '30 channels on antenna TV'] },
+    { image: { k: 'uploads/2024/04/DSC_1147-scaled-1.jpg', alt: 'Fuel station and convenience store' }, items: ['Propane, Gas and Diesel for Sale on Site', 'High Speed Internet Broadband', '30 channels on antenna TV'] },
   ],
 };
 
@@ -89,8 +89,8 @@ export const campgroundMap = {
   h2: 'Directions to Louisville North',
   routes: [
     { from: 'I-65 North', text: 'From I-65 North, Take Exit 1 (Stansifer Ave.) at the stoplight turn right then go about 20 feet and turn left on to Marriott Dr. in front of the Radisson Hotel. We are at the end of the street on the left.' },
-    { from: 'I-65 South', text: 'From I-65 South cross over the Ohio River heading I-65 North. Take Exit #1 (Stansifer Ave) Stay in the far left lane to the stoplight. Turn left onto Stansifer Ave. Go straight through the next light and about 20 feet pass that light turn left onto Marriott Dr. in front of the Radisson Hotel. We are at the end of the street on the left.' },
-    { from: 'I-64 East & I-71 North', text: 'From I-64 East and I-71 North take I-65 North cross over the Ohio River heading I-65 North. Take Exit #1 (Stansifer Ave) Stay in the far left lane to the stoplight. Turn left onto Stansifer Ave. Go straight through the next light and about 20 feet pass that light turn left onto Marriott Dr. in front of the Radisson Hotel. We are at the end of the street on the left.' },
+    { from: 'I-65 South', text: 'From I-65 South cross over the Ohio River heading I-65 North. Take Exit #1 (Stansifer Ave) Stay in the far left lane to the stoplight. Turn left onto Stansifer Ave. Go straight through the next light and about 20 feet past that light turn left onto Marriott Dr. in front of the Radisson Hotel. We are at the end of the street on the left.' },
+    { from: 'I-64 East & I-71 North', text: 'From I-64 East and I-71 North take I-65 North cross over the Ohio River heading I-65 North. Take Exit #1 (Stansifer Ave) Stay in the far left lane to the stoplight. Turn left onto Stansifer Ave. Go straight through the next light and about 20 feet past that light turn left onto Marriott Dr. in front of the Radisson Hotel. We are at the end of the street on the left.' },
     { from: 'I-64 West', text: 'From I-64 West take I-265 East/South to I-65 South to Exit #1 (Stansifer Ave.) at the stoplight turn right then go about 20 feet and turn left on to Marriott Dr. in front of the Radisson Hotel. We are at the end of the street on the left.' },
   ],
   gps: 'GPS: Use 540 Marriott Drive. N38.27959, W85.75421',
@@ -176,6 +176,6 @@ export const footer = {
     submit: 'Send',
     privacy: 'We respect your privacy',
   },
-  copyright: '© 2024 COPYRIGHT. LOUSVILLE NORTH CAMPGROUND. ALL RIGHTS RESERVED. © WEBSITE DESIGN SEPI MARKETING',
+  copyright: '© 2024 COPYRIGHT. LOUISVILLE NORTH CAMPGROUND. ALL RIGHTS RESERVED. © WEBSITE DESIGN SEPI MARKETING',
   headerCta: 'Book Here',
 };

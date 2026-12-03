@@ -18,7 +18,8 @@ function Hero() {
   const fade = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
   const lift = useTransform(scrollYProgress, [0, 1], ['0%', '-30%']);
   const spin = useTransform(scrollYProgress, [0, 1], [0, 160]);
-  // Original H1 markup: "Welcome to<br><b>Welcome to Louisville North Campground RV, Tent, and Cabin Camping</b>".
+  // H1 = small "Welcome to" line + large "Louisville North Campground RV, Tent, and Cabin Camping" (the live site's
+  // repeated "Welcome to" was dropped with the owner's approval).
   const words = h.h1.split(' ');
   return (
     <section ref={ref} className="hero">

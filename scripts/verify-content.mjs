@@ -20,11 +20,19 @@ const SAME_IMAGE = {
   'uploads/elementor/thumbs/dining-qmxzuo65g4ozyf4cdandss6jhm8eanlripojd162rs.jpeg': 'uploads/2024/04/dining.jpeg',
 };
 
-// Owner-approved wording changes (AUDIT.md §3): original text -> text the new pages must show instead.
-const APPROVED = {
-  [norm('Sign up with your email address to receive exciting news and information fromOur Camp on the Kentucky!')]:
-    norm('Sign up with your email address to receive exciting news and information from Louisville North Campground!'),
-};
+// Owner-approved wording changes, 2026-12-03 (AUDIT.md §3 and §5): [original wording, new wording]. Applied to the
+// original headings and text, so the new pages must show the corrected wording at the same heading level.
+const APPROVED_EDITS = [
+  ['Our Camp on the Kentucky!', 'Louisville North Campground!'],
+  ['Welcome to Welcome to', 'Welcome to'],
+  ['Dinning', 'Dining'],
+  ['Sams, ', 'Sam’s Club, '],
+  ['Krogers, Meijer’s', 'Kroger, Meijer'],
+  ['for Sell on Site', 'for Sale on Site'],
+  ['pass that light', 'past that light'],
+  ['LOUSVILLE', 'LOUISVILLE'],
+].map(([a, b]) => [norm(a), norm(b)]);
+const approved = (t) => APPROVED_EDITS.reduce((s, [a, b]) => s.split(a).join(b), t);
 
 function textSegments($, el) {
   const html = ($(el).html() || '').replace(/<br\s*\/?>/gi, '\n').replace(/<\/(p|div|li|h[1-6])>/gi, '\n');
@@ -91,12 +99,13 @@ for (const [route, items] of Object.entries(expected)) {
   const report = [];
   for (const it of items) {
     checked++;
+    const want = it.t && approved(it.t);
+    const note = want !== it.t ? ' (approved edit)' : '';
     if (it.kind === 'heading') {
-      if (!newText.includes(it.t)) report.push(`MISSING ${it.tag}: ${it.t}`);
-      else if (!newHeadings.some((x) => x.startsWith(it.tag + ':') && x.includes(it.t))) report.push(`LEVEL   ${it.tag} not kept for: ${it.t}`);
+      if (!newText.includes(want)) report.push(`MISSING ${it.tag}: ${want}${note}`);
+      else if (!newHeadings.some((x) => x.startsWith(it.tag + ':') && x.includes(want))) report.push(`LEVEL   ${it.tag} not kept for: ${want}${note}`);
     } else if (it.kind === 'text') {
-      const want = APPROVED[it.t] || it.t;
-      if (!newText.includes(want)) report.push(`MISSING text: ${want.slice(0, 120)}${APPROVED[it.t] ? ' (approved edit)' : ''}`);
+      if (!newText.includes(want)) report.push(`MISSING text: ${want.slice(0, 120)}${note}`);
     } else {
       const local = localOf(it.key);
       if (!local || !newHtml.includes(`/media/${local}`)) report.push(`MISSING image: ${it.key}`);

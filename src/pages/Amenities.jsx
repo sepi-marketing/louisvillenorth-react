@@ -8,7 +8,7 @@ import Img from '../components/Img.jsx';
 
 // One icon per amenity line, in the original order.
 const icons = { 'Max Amp 50': Zap, 'Max Length 69′': Ruler, WiFi: Wifi, 'Free Wireless Internet': Router, 'Snack Bar and Convenience Store': Store,
-  'Propane, Gas and Diesel for Sell on Site': Fuel, 'High Speed Internet Broadband': Gauge, '30 channels on antenna TV': Tv };
+  'Propane, Gas and Diesel for Sale on Site': Fuel, 'High Speed Internet Broadband': Gauge, '30 channels on antenna TV': Tv };
 
 export default function Amenities() {
   return (

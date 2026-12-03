@@ -5,7 +5,7 @@ export const routes = [
   { path: '/', page: 'home', title: `Home${S}`, description: 'The Closest Campground To Downtown Louisville!' },
   { path: '/activities/', page: 'activities', title: `Activities${S}`, description: 'Click the button below to make your reservation or call 812-282-4474' },
   { path: '/amenities/', page: 'amenities', title: `Amenities${S}`,
-    description: 'Amenities Max Amp 50 Max Length 69′ WiFi Free Wireless Internet Snack Bar and Convenience Store Propane, Gas and Diesel for Sell on Site High Speed Internet' },
+    description: 'Amenities Max Amp 50 Max Length 69′ WiFi Free Wireless Internet Snack Bar and Convenience Store Propane, Gas and Diesel for Sale on Site High Speed Internet' },
   { path: '/gallery/', page: 'gallery', title: `Gallery${S}`, description: 'Gallery Louisville North Campground' },
   { path: '/campground-map/', page: 'map', title: `Campground Map${S}`,
     description: 'From I-65 North, Take Exit 1 (Stansifer Ave.) at the stoplight turn right then go about 20 feet and turn left on to Marriott Dr. in front of the Radisson' },

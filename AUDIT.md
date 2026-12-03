@@ -28,7 +28,7 @@ folder layout as `wp-content/`. Web-optimized WebP copies are in `public/media/`
 **Content check:** `npm run verify:content` checks 133 items from the original pages against the new pages: every
 H1–H6 at its original level, every paragraph, list item, button label, form label and image, and the site-wide
 header and footer. Result: **133 / 133 present**. Wording changes the owner has approved are listed in the
-script's `APPROVED` table, so it checks for the new wording instead of the old.
+script's `APPROVED_EDITS` list, so it checks for the new wording instead of the old.
 
 ## 3. Broken or wrong on the live site (handled in the rebuild — owner to confirm)
 
@@ -92,22 +92,27 @@ script's `APPROVED` table, so it checks for the new wording instead of the old.
 - Built-in accessibility tools replace the One Click Accessibility plugin: text size, grayscale, contrast modes,
   link underline and readable font.
 
-## 5. Typos kept word for word (awaiting the owner's OK to fix)
+## 5. Typos — fixed (approved 2026-12-03)
 
-| Where | Live text | Suggested |
+| Where | Live text | Now |
 |---|---|---|
-| Home H1 | "Welcome to **Welcome to** Louisville North Campground…" | drop the repeated "Welcome to" |
+| Home H1 | "Welcome to **Welcome to** Louisville North Campground…" | "Welcome to Louisville North Campground RV, Tent, and Cabin Camping" |
 | Home H2 | "Rv sites" | "RV Sites" |
 | Activities H2 | "Dinning" | "Dining" |
-| Activities | "King fish", "Krogers", "Sams" | "Kingfish", "Kroger", "Sam's Club" |
-| Amenities | "Propane, Gas and Diesel for Sell on Site" | "for Sale" |
-| Campground Map | "about 20 feet pass that light" | "past that light" |
-| Footer H2 | "LOUSVILLE NORTH CAMPGROUND" | "LOUISVILLE" |
+| Activities | "King fish", "Sams", "Krogers", "Meijer’s" | "Kingfish", "Sam’s Club", "Kroger", "Meijer" |
+| Amenities (and its meta description) | "Propane, Gas and Diesel for Sell on Site" | "for Sale on Site" |
+| Campground Map (two routes) | "about 20 feet pass that light" | "past that light" |
+| Footer H2 | "LOUSVILLE NORTH CAMPGROUND" | "LOUISVILLE NORTH CAMPGROUND" |
+
+Heading levels are unchanged. The content check knows each correction (`APPROVED_EDITS` in
+`scripts/verify-content.mjs`) and requires the corrected wording on the new pages.
 
 ## 6. Open items
 
 - [ ] Contact and newsletter form endpoint (`VITE_CONTACT_FORM_ENDPOINT`, optional `VITE_NEWSLETTER_ENDPOINT`). Until
       it is set, both forms open the visitor's email app, addressed to louisvillenorthcamp@gmail.com.
 - [ ] `VITE_GTAG_ID=GT-5NGCHJX` for the production build only.
-- [ ] Owner decisions on §3 and §5.
+- [x] Template leftovers (§3.2, §3.3) and typos (§5) — fixed 2026-12-03.
+- [ ] Owner decisions still open in §3: Forest Discovery Center, stay photos, social links, cancellation policy,
+      540 vs 900 Marriott Drive, 69′ vs 70 ft.
 - [ ] Point the domain at the new host when approved.
