@@ -1,0 +1,15 @@
+﻿node_modules
+dist
+dist-ssr
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+.claude/
+
+# Raw crawl of the live site (full HTML incl. third-party scripts) and the per-page outlines made from it - kept
+# locally for reference only. The committed snapshot _migration/expected-content.json is what CI verifies against;
+# every original media file is committed in _migration/originals/.
+_migration/raw/
+_migration/content/

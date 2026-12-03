@@ -1,0 +1,584 @@
+{
+ "/": [
+  {
+   "kind": "heading",
+   "tag": "h1",
+   "t": "welcometowelcometolouisvillenorthcampgroundrv,tent,andcabincamping"
+  },
+  {
+   "kind": "heading",
+   "tag": "h5",
+   "t": "aboutus"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "rvsites"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "cabins"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "tentsites"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "amenities"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "localareaattractions"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "welcometolouisville"
+  },
+  {
+   "kind": "text",
+   "t": "theclosestcampgroundtodowntownlouisville!"
+  },
+  {
+   "kind": "text",
+   "t": "justafewminutesfromdowntownlouisville,kentuckyquick-and-easyaccessfromi-65ourcampgroundmakesanidealbasecampforattendingthecity’smajorevents,conventions,andmyriadattractions.you’llfindalltheconveniencesyouneedhere,includingfullhookupswithwi-fi,high-speedinternetandupto30channelsontheregularantennaateveryrvsite.rvserviceisavailablenextdoor."
+  },
+  {
+   "kind": "text",
+   "t": "enjoyacityfullofshops,restaurantsandsportingevents.visitchurchilldownsanditskentuckyderbymuseum.takethekidstothelouisvillesciencecenter,thelouisvillesluggermuseumandthelouisvillezoo.maxpullthru:70feet.yourhosts:barbararingoandpammoore.clickhereforcancellationpolicy"
+  },
+  {
+   "kind": "text",
+   "t": "pullthruorbackin–20,30and50ampfullhookupsnicepavedsitesforallsizedrigs.closetoallcampgroundamenities.onlyminutesfromlouisville."
+  },
+  {
+   "kind": "text",
+   "t": "1roomcampingcabinourcabinssleep4peopleinadoublebedandbunkbed.enjoyyourfrontporchswing,cookamealonthegrilloreatonthenicetableoutfront.verycleanrestroomsandshowerscloseby."
+  },
+  {
+   "kind": "text",
+   "t": "tent,water/electricnoneedtoroughitintheelectricsites.bringthecoffeepotandtoaster.thesesitesareallclosetoourshowersandverycleanrestrooms.roomforyourroveraswellandpetsareallowed."
+  },
+  {
+   "kind": "text",
+   "t": "comerelaxandunwindwithus.ourestablishmentisn’tjustadestinationforleisure;it’sawelcomingcommunitythatoffersarangeofamenitiesforourtreasuredguests.wecarefullyhandpickedthesefacilitieswithyourultimatecomfortinmind."
+  },
+  {
+   "kind": "text",
+   "t": "justafewminutesfromdowntownlouisville,kentuckyquick-and-easyaccessfromi-65ourcampgroundmakesanidealbasecampforattendingthecity’smajorevents,conventions,andmyriadattractions."
+  },
+  {
+   "kind": "text",
+   "t": "book"
+  },
+  {
+   "kind": "text",
+   "t": "seemore"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Local-Attractions.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Local-Attractions-2.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Local-Attractions-3.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/DSC_1118-scaled-2.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/DSC_1147-scaled-1.jpg"
+  },
+  {
+   "kind": "text",
+   "t": "bookhere"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/02/Logo-Lousville.png"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "discoverinspirationinyourhomeawayfromhome!"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "signupforournewsletter"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "©2024copyright.lousvillenorthcampground.allrightsreserved.©websitedesignsepimarketing"
+  },
+  {
+   "kind": "text",
+   "t": "signupforournewsletter"
+  },
+  {
+   "kind": "text",
+   "t": "signupwithyouremailaddresstoreceiveexcitingnewsandinformationfromourcamponthekentucky!"
+  },
+  {
+   "kind": "text",
+   "t": "werespectyourprivacy"
+  },
+  {
+   "kind": "text",
+   "t": "900marriottdriveclarksville,in47129"
+  },
+  {
+   "kind": "text",
+   "t": "812-282-4474"
+  },
+  {
+   "kind": "text",
+   "t": "louisvillenorthcamp@gmail.com"
+  },
+  {
+   "kind": "text",
+   "t": "bookhere!"
+  },
+  {
+   "kind": "text",
+   "t": "emailaddress"
+  },
+  {
+   "kind": "text",
+   "t": "send"
+  }
+ ],
+ "/activities/": [
+  {
+   "kind": "heading",
+   "tag": "h1",
+   "t": "activities"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "shopping"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "dinning"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "walking/biking"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "sports"
+  },
+  {
+   "kind": "text",
+   "t": "clickthebuttonbelowtomakeyourreservation"
+  },
+  {
+   "kind": "text",
+   "t": "orcall812-282-4474"
+  },
+  {
+   "kind": "text",
+   "t": "thingstodo"
+  },
+  {
+   "kind": "text",
+   "t": "greentreemallis4milesawaygreentreemall.com"
+  },
+  {
+   "kind": "text",
+   "t": "basspro4milesawaybasspro.com"
+  },
+  {
+   "kind": "text",
+   "t": "walmartis4milesawaywalmart.com"
+  },
+  {
+   "kind": "text",
+   "t": "lowes/homedepotare4milesaway."
+  },
+  {
+   "kind": "text",
+   "t": "target,bestbuy,sams,oldnavy,petsmart,krogers,meijer’sandtjmaxxareall4milesaway."
+  },
+  {
+   "kind": "text",
+   "t": "kingfish"
+  },
+  {
+   "kind": "text",
+   "t": "hooters"
+  },
+  {
+   "kind": "text",
+   "t": "harry’staphouse"
+  },
+  {
+   "kind": "text",
+   "t": "enjoywalkingandbikingonthelewisandclarkheritagetrail."
+  },
+  {
+   "kind": "text",
+   "t": "rideyourbikeacrosstheohiorivertodowntownlouisville."
+  },
+  {
+   "kind": "text",
+   "t": "louisvillebatsbaseballminorleagueisonly3mileslouisvillebats.com"
+  },
+  {
+   "kind": "text",
+   "t": "uoflbasketballcollegeteam2milesuoflsports.com"
+  },
+  {
+   "kind": "text",
+   "t": "clickthebuttonbelowtomakeyourreservationorcall812-282-4474"
+  },
+  {
+   "kind": "text",
+   "t": "bookhere!"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Louiseville-north-campground-shopping.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/dining.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/bike-ride1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Sports.jpg"
+  }
+ ],
+ "/amenities/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "amenities"
+  },
+  {
+   "kind": "text",
+   "t": "maxamp50"
+  },
+  {
+   "kind": "text",
+   "t": "maxlength69′"
+  },
+  {
+   "kind": "text",
+   "t": "wifi"
+  },
+  {
+   "kind": "text",
+   "t": "freewirelessinternet"
+  },
+  {
+   "kind": "text",
+   "t": "snackbarandconveniencestore"
+  },
+  {
+   "kind": "text",
+   "t": "propane,gasanddieselforsellonsite"
+  },
+  {
+   "kind": "text",
+   "t": "highspeedinternetbroadband"
+  },
+  {
+   "kind": "text",
+   "t": "30channelsonantennatv"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/DSC_1131-scaled-1-1024x683.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/DSC_1118-scaled-1-1024x683.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/DSC_1147-scaled-1-1024x683.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Amenities.jpeg"
+  }
+ ],
+ "/campground-map/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "directionstolouisvillenorth"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "generalinformation"
+  },
+  {
+   "kind": "text",
+   "t": "fromi-65north,takeexit1(stansiferave.)atthestoplightturnrightthengoabout20feetandturnleftontomarriottdr.infrontoftheradissonhotel.weareattheendofthestreetontheleft."
+  },
+  {
+   "kind": "text",
+   "t": "fromi-65southcrossovertheohioriverheadingi-65north.takeexit#1(stansiferave)stayinthefarleftlanetothestoplight.turnleftontostansiferave.gostraightthroughthenextlightandabout20feetpassthatlightturnleftontomarriottdr.infrontoftheradissonhotel.weareattheendofthestreetontheleft."
+  },
+  {
+   "kind": "text",
+   "t": "fromi-64eastandi-71northtakei-65northcrossovertheohioriverheadingi-65north.takeexit#1(stansiferave)stayinthefarleftlanetothestoplight.turnleftontostansiferave.gostraightthroughthenextlightandabout20feetpassthatlightturnleftontomarriottdr.infrontoftheradissonhotel.weareattheendofthestreetontheleft."
+  },
+  {
+   "kind": "text",
+   "t": "fromi-64westtakei-265east/southtoi-65southtoexit#1(stansiferave.)atthestoplightturnrightthengoabout20feetandturnleftontomarriottdr.infrontoftheradissonhotel.weareattheendofthestreetontheleft."
+  },
+  {
+   "kind": "text",
+   "t": "gps:use540marriottdrive.n38.27959,w85.75421"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/05/Louisville-North-site-Map-1-1024x650.png"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Direction-1024x667.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/07/Louisville-N-CG-back-791x1024.jpg"
+  }
+ ],
+ "/contact-us/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "contactus"
+  },
+  {
+   "kind": "text",
+   "t": "pleaseusethisformtosendusanemailwithanyquestionsorcommentsyoumayhave.wewillrespondassoonaspossible.foranevenfasterresponse,pleasecall812-282-4474"
+  },
+  {
+   "kind": "text",
+   "t": "first"
+  },
+  {
+   "kind": "text",
+   "t": "last"
+  },
+  {
+   "kind": "text",
+   "t": "email"
+  },
+  {
+   "kind": "text",
+   "t": "commentormessage"
+  },
+  {
+   "kind": "text",
+   "t": "submit"
+  }
+ ],
+ "/gallery/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "gallery"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "louisvillenorthcampground"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-1.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-2.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-3.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-4.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-5.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-6.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-7.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-8.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-9.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-10.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-11.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/Gallery-12.jpeg"
+  }
+ ],
+ "/local-attractions/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "localattractions"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "louisvillenorthcampground"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "churchilldowns,inc."
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "derbydinnerplayhouse"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "big4bridge"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "fallsoftheohio"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "fallsoftheohiointerpretivecenter"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "kentuckyderbymuseum"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "louisvillezoo"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "louisvillemegacavern"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "huberorchardandwinery"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "muhammadalicenter"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "kfcyumcenter"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "theforestdiscoverycenter"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/2.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/3.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/4.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/5.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/6.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/7.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/8.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/9.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/10.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/11.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "uploads/2024/04/12.jpg"
+  }
+ ]
+}
