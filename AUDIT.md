@@ -27,7 +27,8 @@ folder layout as `wp-content/`. Web-optimized WebP copies are in `public/media/`
 
 **Content check:** `npm run verify:content` checks 133 items from the original pages against the new pages: every
 H1–H6 at its original level, every paragraph, list item, button label, form label and image, and the site-wide
-header and footer. Result: **133 / 133 present**.
+header and footer. Result: **133 / 133 present**. Wording changes the owner has approved are listed in the
+script's `APPROVED` table, so it checks for the new wording instead of the old.
 
 ## 3. Broken or wrong on the live site (handled in the rebuild — owner to confirm)
 
@@ -39,10 +40,26 @@ header and footer. Result: **133 / 133 present**.
 2. **Every Local Attractions card links to an unrelated website.** All 12 point to Lexington-area businesses copied
    from the same template: irishacresgallery.com, kybourbontrail.com, wildsidewinery.com, airdriestud.com,
    coolmore.com, lanesend.com, pinoakstud.com, threechimneys.com, winstarfarm.com, keeneland.com, kyhorsepark.com
-   and jouetthouse.org. For example, "Churchill Downs" links to an art gallery. The rebuild shows the cards
-   **without links**. *If you want the cards linked, approve the correct official sites and they will be added.*
-3. **The footer newsletter says "information from Our Camp on the Kentucky!"**, which is the other site's name. It
-   is kept word for word for now. *Suggested fix: "…from Louisville North Campground!"*
+   and jouetthouse.org. For example, "Churchill Downs" links to an art gallery.
+   **Fixed (approved 2026-12-03):** each card now links to the attraction's own official site, opening in a new tab.
+   Every link was checked to load:
+
+   | Card | Links to |
+   |---|---|
+   | CHURCHILL DOWNS, INC. | churchilldowns.com |
+   | DERBY DINNER PLAYHOUSE | derbydinner.com |
+   | BIG 4 BRIDGE | ourwaterfront.org/feature/big-four-bridge/ (Waterfront Park, which runs the bridge) |
+   | FALLS OF THE OHIO | in.gov — Falls of the Ohio State Park |
+   | FALLS OF THE OHIO INTERPRETIVE CENTER | fallsoftheohio.org (Falls of the Ohio Foundation) |
+   | KENTUCKY DERBY MUSEUM | derbymuseum.org |
+   | LOUISVILLE ZOO | louisvillezoo.org |
+   | LOUISVILLE MEGA CAVERN | louisvillemegacavern.com |
+   | HUBER ORCHARD AND WINERY | huberwinery.com |
+   | MUHAMMAD ALI CENTER | alicenter.org |
+   | KFC YUM CENTER | kfcyumcenter.com |
+   | THE FOREST DISCOVERY CENTER | *not linked*: no working official website was found; it may have closed. *Please confirm whether it is still open, or replace it.* |
+3. **The footer newsletter said "information from Our Camp on the Kentucky!"**, which is the other site's name.
+   **Fixed (approved 2026-12-03):** it now reads "…information from Louisville North Campground!"
 4. **The footer has Facebook and Twitter icons with no links.** They are left out of the rebuild until the real
    profile URLs are provided.
 5. **"Click here for Cancellation Policy"** on the home page is plain text: there is no link and no policy page. The

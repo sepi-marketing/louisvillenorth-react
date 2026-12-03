@@ -20,6 +20,12 @@ const SAME_IMAGE = {
   'uploads/elementor/thumbs/dining-qmxzuo65g4ozyf4cdandss6jhm8eanlripojd162rs.jpeg': 'uploads/2024/04/dining.jpeg',
 };
 
+// Owner-approved wording changes (AUDIT.md §3): original text -> text the new pages must show instead.
+const APPROVED = {
+  [norm('Sign up with your email address to receive exciting news and information fromOur Camp on the Kentucky!')]:
+    norm('Sign up with your email address to receive exciting news and information from Louisville North Campground!'),
+};
+
 function textSegments($, el) {
   const html = ($(el).html() || '').replace(/<br\s*\/?>/gi, '\n').replace(/<\/(p|div|li|h[1-6])>/gi, '\n');
   return cheerio.load(`<x>${html}</x>`)('x').text().split('\n').map((s) => s.trim()).filter((s) => s.length > 1);
@@ -89,7 +95,8 @@ for (const [route, items] of Object.entries(expected)) {
       if (!newText.includes(it.t)) report.push(`MISSING ${it.tag}: ${it.t}`);
       else if (!newHeadings.some((x) => x.startsWith(it.tag + ':') && x.includes(it.t))) report.push(`LEVEL   ${it.tag} not kept for: ${it.t}`);
     } else if (it.kind === 'text') {
-      if (!newText.includes(it.t)) report.push(`MISSING text: ${it.t.slice(0, 120)}`);
+      const want = APPROVED[it.t] || it.t;
+      if (!newText.includes(want)) report.push(`MISSING text: ${want.slice(0, 120)}${APPROVED[it.t] ? ' (approved edit)' : ''}`);
     } else {
       const local = localOf(it.key);
       if (!local || !newHtml.includes(`/media/${local}`)) report.push(`MISSING image: ${it.key}`);

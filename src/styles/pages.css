@@ -213,6 +213,13 @@
 .attr__body { display: flex; align-items: baseline; gap: 14px; padding: 22px 24px 26px; }
 .attr__num { font-family: var(--f-display); color: var(--orange); font-size: 1.1rem; flex: none; }
 .attr__title { font-family: var(--f-body); font-weight: 800; font-size: clamp(1rem, 1.3vw, 1.15rem); letter-spacing: 0.06em; line-height: 1.3; color: var(--forest-3); }
+.attr { position: relative; }
+.attr__link { color: inherit; text-decoration: none; }
+.attr__link::after { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: inherit; } /* whole card is the click target */
+.attr__link:focus-visible { outline: none; }
+.attr:has(.attr__link:focus-visible) { outline: 3px solid var(--orange); outline-offset: 3px; }
+.attr__arrow { margin-left: auto; flex: none; align-self: center; color: var(--forest); transition: transform 0.4s var(--ease), color 0.3s; }
+.attr:hover .attr__arrow { transform: translate(3px, -3px); color: var(--orange); }
 .attrs__truss { color: rgb(40 88 64 / 0.2); margin-top: clamp(60px, 8vw, 110px); width: 130%; margin-left: -15%; }
 @media (max-width: 1000px) { .attrs__grid { grid-template-columns: 1fr 1fr; } .attr--low { margin-top: 0; } }
 @media (max-width: 600px) { .attrs__grid { grid-template-columns: 1fr; } }

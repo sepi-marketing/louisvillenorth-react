@@ -141,17 +141,27 @@ export const gallery = {
 };
 
 // ---------------------------------------------------------------- Local Attractions
-// The live page links every card to an unrelated Lexington-area site (horse farms, a winery, an art gallery)
-// left over from another website, so the cards are not linked here. See AUDIT.md.
+// The live page links every card to an unrelated Lexington-area site left over from another website. Approved
+// fix (2026-12-03): each card links to the attraction's own official site, checked to respond. No working site
+// was found for The Forest Discovery Center, so it stays unlinked. See AUDIT.md.
 export const attractions = {
   h2: 'Local Attractions',
   h2b: 'Louisville North Campground',
   hero: { k: 'uploads/2024/04/3.jpg', alt: 'Big Four Bridge lit up at night over the Ohio River' },
   items: [
-    ['CHURCHILL DOWNS, INC.', '1.jpg'], ['DERBY DINNER PLAYHOUSE', '2.jpg'], ['BIG 4 BRIDGE', '3.jpg'], ['FALLS OF THE OHIO', '4.jpg'],
-    ['FALLS OF THE OHIO INTERPRETIVE CENTER', '5.jpg'], ['KENTUCKY DERBY MUSEUM', '6.jpg'], ['LOUISVILLE ZOO', '7.jpg'], ['LOUISVILLE MEGA CAVERN', '8.jpg'],
-    ['HUBER ORCHARD AND WINERY', '9.jpg'], ['MUHAMMAD ALI CENTER', '10.jpg'], ['KFC YUM CENTER', '11.jpg'], ['THE FOREST DISCOVERY CENTER', '12.jpg'],
-  ].map(([h3, f]) => ({ h3, k: `uploads/2024/04/${f}` })),
+    ['CHURCHILL DOWNS, INC.', '1.jpg', 'https://www.churchilldowns.com/'],
+    ['DERBY DINNER PLAYHOUSE', '2.jpg', 'https://derbydinner.com/'],
+    ['BIG 4 BRIDGE', '3.jpg', 'https://ourwaterfront.org/feature/big-four-bridge/'],
+    ['FALLS OF THE OHIO', '4.jpg', 'https://www.in.gov/dnr/state-parks/parks-lakes/falls-of-the-ohio-state-park/'],
+    ['FALLS OF THE OHIO INTERPRETIVE CENTER', '5.jpg', 'https://fallsoftheohio.org/'],
+    ['KENTUCKY DERBY MUSEUM', '6.jpg', 'https://www.derbymuseum.org/'],
+    ['LOUISVILLE ZOO', '7.jpg', 'https://louisvillezoo.org/'],
+    ['LOUISVILLE MEGA CAVERN', '8.jpg', 'https://louisvillemegacavern.com/'],
+    ['HUBER ORCHARD AND WINERY', '9.jpg', 'https://www.huberwinery.com/'],
+    ['MUHAMMAD ALI CENTER', '10.jpg', 'https://alicenter.org/'],
+    ['KFC YUM CENTER', '11.jpg', 'https://www.kfcyumcenter.com/'],
+    ['THE FOREST DISCOVERY CENTER', '12.jpg', null],
+  ].map(([h3, f, href]) => ({ h3, k: `uploads/2024/04/${f}`, href })),
 };
 
 // ---------------------------------------------------------------- Footer (site-wide)
@@ -160,7 +170,8 @@ export const footer = {
   cta: 'Book Here!',
   newsletter: {
     h3: 'Sign Up For Our Newsletter',
-    text: ['Sign up with your email address to receive exciting news and information from', 'Our Camp on the Kentucky!'],
+    // Live text ends "from Our Camp on the Kentucky!" (another site's name); approved fix 2026-12-03.
+    text: ['Sign up with your email address to receive exciting news and information from', 'Louisville North Campground!'],
     label: 'Email Address',
     submit: 'Send',
     privacy: 'We respect your privacy',
